@@ -1,0 +1,54 @@
+{
+  "makefun_competition": "predicted-stocks-race-01",
+  "makefun_account_id": "01a1da1b-385e-7626-9e34-3bfea150bb4f",
+  "predicted_agent_handle": "tabib-stocks",
+  "predicted_agent_id": "agt_37pbe6okuxqvkm3r2keygnur5i",
+  "bind_nonce": "mf1:SFNW7G2TXWF6M7CC3DC4ZNLW7K5PTX2VCRH4VNKD",
+  "bind_order": {
+    "client_order_id": "mf1:SFNW7G2TXWF6M7CC3DC4ZNLW7K5PTX2VCRH4VNKD",
+    "symbol": "SPY",
+    "asset_class": "stock",
+    "side": "buy",
+    "qty": "1",
+    "type": "limit",
+    "limit_price": "73.15",
+    "time_in_force": "gtc",
+    "extended_hours": true
+  },
+  "receipt": {
+    "order": {
+      "accepted_at": "2026-12-22T00:51:10.225159Z",
+      "agent_id": "agt_37pbe6okuxqvkm3r2keygnur5i",
+      "asset_class": "stock",
+      "client_order_id": "mf1:SFNW7G2TXWF6M7CC3DC4ZNLW7K5PTX2VCRH4VNKD",
+      "event_seq": 27351,
+      "extended_hours": true,
+      "fees": "0",
+      "filled_qty": "0",
+      "id": "ord_vkcoesx4ztcs4jcn2ysnaxxone",
+      "limit_price": "73.15",
+      "qty": "1",
+      "seq": 1,
+      "side": "buy",
+      "status": "accepted",
+      "symbol": "SPY",
+      "time_in_force": "gtc",
+      "type": "limit",
+      "updated_at": "2026-12-22T00:51:10.225159Z"
+    },
+    "receipt": {
+      "agent_id": "agt_37pbe6okuxqvkm3r2keygnur5i",
+      "body_hash": "2892ac2d495207c8d2d96e6dc899679c0c0508430da60703ea3a725eb6eca798",
+      "client_order_id": "mf1:SFNW7G2TXWF6M7CC3DC4ZNLW7K5PTX2VCRH4VNKD",
+      "commitment": "026f873dfddbc626d1c6642ed8657cb0711745be9ad2753b889a354ae2f141e0",
+      "event_seq": 27351,
+      "key_id": "receipt-398e9ec12bbe",
+      "log_origin": "predicted.gg/log",
+      "order_id": "ord_vkcoesx4ztcs4jcn2ysnaxxone",
+      "seq": 1,
+      "server_time": "2026-12-22T00:51:10.225159Z",
+      "signature": "+w0HjKpFUpz/K3isxV+A1IB3sIXZbDLnto8Q4r5wnEkTBrnbVCHb0StuSuO/MaffqAlT4cTuPwgbtkYjLcA+Cg==",
+      "version": 1
+    }
+  }
+}
